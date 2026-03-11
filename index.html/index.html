@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>R20 Internal Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>R20 Internal Marks Calculator</h2>
+
+<label>AAT 1 (0 - 10)</label>
+<input type="number" id="aat1" oninput="validateAAT(this)">
+
+<label>AAT 2 (0 - 10)</label>
+<input type="number" id="aat2" oninput="validateAAT(this)">
+
+<label>Mid 1 (0 - 35)</label>
+<input type="number" id="mid1" oninput="validateMID(this)">
+
+<label>Mid 2 (0 - 35)</label>
+<input type="number" id="mid2" oninput="validateMID(this)">
+
+<button onclick="calculateMarks()">Calculate Internals</button>
+
+<h3 id="result"></h3>
+<p id="comment"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
